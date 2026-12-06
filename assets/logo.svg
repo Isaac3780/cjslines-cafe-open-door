@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 72" role="img" aria-labelledby="title desc">
+  <title id="title">Broad Vision Community Hub</title>
+  <desc id="desc">Simple logo with an open doorway and table, with the words Broad Vision Community Hub.</desc>
+  <g fill="none" stroke="#1f4d43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 60V26a18 18 0 0 1 36 0v34"/>
+    <path d="M20 60V28a10 10 0 0 1 20 0v32"/>
+    <path d="M6 60h48"/>
+    <path d="M30 38v22"/>
+  </g>
+  <circle cx="30" cy="20" r="3" fill="#d97745"/>
+  <text x="64" y="32" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="#1f4d43">Broad Vision</text>
+  <text x="65" y="54" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="3" fill="#d97745">COMMUNITY HUB</text>
+</svg>
