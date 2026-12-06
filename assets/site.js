@@ -60,7 +60,13 @@
         var fd = new FormData(form);
         var data = {};
         fd.forEach(function (value, key) {
-          data[key] = String(value).trim();
+          var val = String(value).trim();
+          if (Object.prototype.hasOwnProperty.call(data, key)) {
+            if (!Array.isArray(data[key])) data[key] = [data[key]];
+            data[key].push(val);
+          } else {
+            data[key] = val;
+          }
         });
         delete data['_gotcha'];
 
@@ -69,9 +75,10 @@
 
         var label = {
           contact: 'Thanks for your message. We will be in touch soon.',
-          signup: 'You are on the list. We will contact you about the next activity.',
-          volunteer: 'Thank you for offering to help. We will follow up shortly.',
-          donation: 'Thank you for your interest in supporting Broad Vision.'
+          signup: 'Your interest is registered. We will contact you about the next intake.',
+          partner: 'Thank you for your interest in partnering. We will follow up shortly.',
+          volunteer: 'Thank you for offering to serve. We will be in touch soon.',
+          donation: 'Thank you for your interest in sponsoring a place.'
         }[type] || 'Thank you. Your details have been saved on this local demo.';
 
         showFormMessage(form, label);
