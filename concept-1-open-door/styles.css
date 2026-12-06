@@ -178,6 +178,8 @@ p:last-child { margin-bottom: 0; }
 
 .brand { display: block; flex: none; }
 .brand img { width: 186px; height: auto; }
+.brand .brand-logo { width: 150px; }
+.brand-sub { display: block; margin-top: 2px; font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: #d97745; text-align: center; }
 
 .site-nav {
   display: flex;
